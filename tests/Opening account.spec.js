@@ -22,7 +22,7 @@ await page.locator('#fromAccountId').selectOption({label:'13344'})
 await page.getByRole('button', { name: 'Open New Account' }).click();
 
 
-// Assertions on success page
+// PAGE
   await expect(page.getByRole('heading', { name: 'Account Opened!' })).toBeVisible();
   await expect(page.getByText('Congratulations, your account is now open.')).toBeVisible()
 
