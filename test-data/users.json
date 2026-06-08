@@ -1,0 +1,5 @@
+{
+  "validUser": { "username": "john", "password": "demo" },
+  "savingsAccount": { "accountType": "SAVINGS", "fromAccount": "13344" },
+  "checkingAccount": { "accountType": "CHECKING", "fromAccount": "13344" }
+}
