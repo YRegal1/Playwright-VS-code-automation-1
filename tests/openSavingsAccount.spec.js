@@ -1,10 +1,10 @@
 const { test, expect } = require('@playwright/test');
-const { LoginPage }       = require('../pages/LoginPage');
-const { AccountsPage }    = require('../pages/AccountsPage');
+const { LoginPage } = require('../pages/LoginPage');
+const { AccountsPage } = require('../pages/AccountsPage');
 const { OpenAccountPage } = require('../pages/OpenAccountPage');
 const testData = require('../test-data/users.json');
 
-test.describe('Open New Account', () => {
+test.describe('Open Savings Account', () => {
   test.beforeEach(async ({ page }) => {
     const loginPage    = new LoginPage(page);
     const accountsPage = new AccountsPage(page);
